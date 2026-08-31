@@ -1,0 +1,7 @@
+{
+  "name": "Health AI",
+  "description": "Um assistente de saúde e bem-estar moderno alimentado por IA, oferecendo consultas personalizadas, recomendações de saúde e notícias médicas em tempo real.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
